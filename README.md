@@ -76,6 +76,11 @@ Summarize the given article about Blockchain Technology using the following stru
 
 Use bullet points wherever appropriate and explain each section in simple English.
 ```
+## Cross Platform AI Evaluation
+## ChatGPT – Basic Prompt
+```
+Summarize the given article titled "The Basics of Blockchain Technology". Explain its definition, working process, types, features, advantages, limitations, and real-world applications in simple English.
+```
 
 
 
